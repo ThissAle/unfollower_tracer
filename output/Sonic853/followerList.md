@@ -1,5 +1,6 @@
 | GitHub Account                                              | Avatar                                                                                                                           | Remark   |
 |-------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------|----------|
+| [chintyb](https://github.com/chintyb)                       | <a href="https://github.com/chintyb"><img src="https://github.com/chintyb.png" width=75px height=75px></a>                       |          |
 | [shoula3721](https://github.com/shoula3721)                 | <a href="https://github.com/shoula3721"><img src="https://github.com/shoula3721.png" width=75px height=75px></a>                 |          |
 | [LittleApple-fp16](https://github.com/LittleApple-fp16)     | <a href="https://github.com/LittleApple-fp16"><img src="https://github.com/LittleApple-fp16.png" width=75px height=75px></a>     |          |
 | [xmtrockET](https://github.com/xmtrockET)                   | <a href="https://github.com/xmtrockET"><img src="https://github.com/xmtrockET.png" width=75px height=75px></a>                   |          |
