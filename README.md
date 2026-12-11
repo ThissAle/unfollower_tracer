@@ -2,6 +2,7 @@
 ## Users who unfollowed you:
 | GitHub Account                                                | Avatar                                                                                                                             | Remark   |
 |---------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|----------|
+| [tobr0x400000](https://github.com/tobr0x400000)               | <a href="https://github.com/tobr0x400000"><img src="https://github.com/tobr0x400000.png" width=75px height=75px></a>               |          |
 | [Mira-br0x400000](https://github.com/Mira-br0x400000)         | <a href="https://github.com/Mira-br0x400000"><img src="https://github.com/Mira-br0x400000.png" width=75px height=75px></a>         |          |
 | [applecat88](https://github.com/applecat88)                   | <a href="https://github.com/applecat88"><img src="https://github.com/applecat88.png" width=75px height=75px></a>                   |          |
 | [gui-ying233](https://github.com/gui-ying233)                 | <a href="https://github.com/gui-ying233"><img src="https://github.com/gui-ying233.png" width=75px height=75px></a>                 |          |
@@ -57,6 +58,6 @@
 | [meliksahyorulmazlar](https://github.com/meliksahyorulmazlar) | <a href="https://github.com/meliksahyorulmazlar"><img src="https://github.com/meliksahyorulmazlar.png" width=75px height=75px></a> |          |
 | [thisoverride](https://github.com/thisoverride)               | <a href="https://github.com/thisoverride"><img src="https://github.com/thisoverride.png" width=75px height=75px></a>               |          |
 | [hauntmuskie](https://github.com/hauntmuskie)                 | <a href="https://github.com/hauntmuskie"><img src="https://github.com/hauntmuskie.png" width=75px height=75px></a>                 |          |## Users who followed you yesterday:
-| GitHub Account                        | Avatar                                                                                                     | Remark   |
-|---------------------------------------|------------------------------------------------------------------------------------------------------------|----------|
-| [chintyb](https://github.com/chintyb) | <a href="https://github.com/chintyb"><img src="https://github.com/chintyb.png" width=75px height=75px></a> |          |
+| GitHub Account                              | Avatar                                                                                                           | Remark   |
+|---------------------------------------------|------------------------------------------------------------------------------------------------------------------|----------|
+| [br0x400000](https://github.com/br0x400000) | <a href="https://github.com/br0x400000"><img src="https://github.com/br0x400000.png" width=75px height=75px></a> |          |
