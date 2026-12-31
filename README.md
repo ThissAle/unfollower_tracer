@@ -59,6 +59,6 @@
 | [meliksahyorulmazlar](https://github.com/meliksahyorulmazlar) | <a href="https://github.com/meliksahyorulmazlar"><img src="https://github.com/meliksahyorulmazlar.png" width=75px height=75px></a> |          |
 | [thisoverride](https://github.com/thisoverride)               | <a href="https://github.com/thisoverride"><img src="https://github.com/thisoverride.png" width=75px height=75px></a>               |          |
 | [hauntmuskie](https://github.com/hauntmuskie)                 | <a href="https://github.com/hauntmuskie"><img src="https://github.com/hauntmuskie.png" width=75px height=75px></a>                 |          |## Users who followed you yesterday:
-| GitHub Account                              | Avatar                                                                                                           | Remark   |
-|---------------------------------------------|------------------------------------------------------------------------------------------------------------------|----------|
-| [honeydatax](https://github.com/honeydatax) | <a href="https://github.com/honeydatax"><img src="https://github.com/honeydatax.png" width=75px height=75px></a> |          |
+| GitHub Account                        | Avatar                                                                                                     | Remark   |
+|---------------------------------------|------------------------------------------------------------------------------------------------------------|----------|
+| [forincc](https://github.com/forincc) | <a href="https://github.com/forincc"><img src="https://github.com/forincc.png" width=75px height=75px></a> |          |
